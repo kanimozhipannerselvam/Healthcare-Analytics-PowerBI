@@ -121,7 +121,8 @@ AVERAGE(Fact_Encounters[Visit_Duration_Minutes])
 
 Add your actual Power BI dashboard screenshot here.
 
-![Healthcare Analytics Dashboard](Dashboard/Dashboard.png)
+<img width="922" height="540" alt="image" src="https://github.com/user-attachments/assets/28fbba43-2d8b-45df-af35-748b2f6aff6d" />
+
 
 ## RESULT
 
